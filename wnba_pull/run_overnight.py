@@ -8,7 +8,7 @@ Packages + uploads after the stats backfill (so the heavy data is available by
 morning even while polling continues), then again at the very end.
 
 Launch detached so it survives the terminal/session:
-    cd ~/code/nba-modeling
+    cd ~/code/betting/nba-modeling
     setsid uv run python -m wnba_pull.run_overnight > wnba_data/run.log 2>&1 &
 """
 import threading

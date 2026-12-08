@@ -11,7 +11,7 @@ credits. Your quota resets on the **17th** (billing anniversary), next on
 **What to run** (any time on/after June 17):
 
 ```bash
-cd ~/code/nba-modeling
+cd ~/code/betting/nba-modeling
 ./wnba_pull/pull_2025_odds.sh
 ```
 
